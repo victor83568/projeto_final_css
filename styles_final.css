@@ -1,0 +1,49 @@
+body {
+    background-color:black
+}
+
+.projects {
+    width:50%;
+    height: auto;
+    padding:20px;
+    background-color:white;
+    display: block;
+    margin: 0 auto 100px auto;
+}
+
+#item-1 {
+    transform: rotate(-5deg);
+}
+
+#item-2 {
+    transform: rotate(5deg);
+}
+
+#item-3 {
+    transform: rotate(-5deg);
+}
+
+h2 {
+    text-align: center;
+    color:white;
+}
+
+header {
+    color:white;
+    text-align: center;
+}
+
+#sobre {
+    text-align: center;
+    color:white;
+}
+
+footer {
+    text-align: left;
+    color:white;
+}
+
+#contato {
+    color:white;
+    text-align: center;
+}
